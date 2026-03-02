@@ -1,4 +1,4 @@
-# Graph Neural Network Portfolio Suite
+# Graph Neural Network Portfolio
 
 A compact portfolio repo showcasing **three graph-learning problems** across different domains:
 
